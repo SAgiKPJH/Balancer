@@ -8,7 +8,17 @@
 - balancer 만들기
 
 ### 회의록
-- [x] [2024.11.30](https://github.com/SagiK-Repository/Balancer/issues/1)
+- v1 (2023.05.26. ~ 2025.08.30.)
+  - [x] [2024.11.30 회의록](https://github.com/SagiK-Repository/Balancer/issues/1)
+  - [x] [2024.12.07 회의록](https://github.com/SagiK-Repository/Balancer/issues/2)
+  - [x] [2025.01.05 회의록](https://github.com/SagiK-Repository/Balancer/issues/3)
+  - [x] [2025.01.12 회의록](https://github.com/SagiK-Repository/Balancer/issues/4)
+  - [x] [2025.01.19 회의록](https://github.com/SagiK-Repository/Balancer/issues/5)
+  - [x] [2025.02.02 회의록](https://github.com/SagiK-Repository/Balancer/issues/7)
+  - [x] [2025.04.06 회의록](https://github.com/SagiK-Repository/Balancer/issues/8)
+  - [x] [2025.05.24 상황 보고](https://github.com/SagiK-Repository/Balancer/issues/10)
+  - [x] [2025.06.02 박기호 개발 보고](https://github.com/SagiK-Repository/Balancer/issues/13)
+- v2
 
 
 ### Git Commit 규칙

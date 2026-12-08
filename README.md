@@ -18,6 +18,7 @@
   - [x] [2025.04.06 회의록](https://github.com/SagiK-Repository/Balancer/issues/8)
   - [x] [2025.05.24 상황 보고](https://github.com/SagiK-Repository/Balancer/issues/10)
   - [x] [2025.06.02 박기호 개발 보고](https://github.com/SagiK-Repository/Balancer/issues/13)
+  - [x] [2025.08.30 결과 정리](/docs/v1/2025-08-30-결과%20정리.md)
 - v2
 
 
